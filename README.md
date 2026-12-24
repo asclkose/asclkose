@@ -1,11 +1,6 @@
 <h1>Jonhan Chen</h1>
 
-<p><code>software engineer / data systems / ai tooling</code></p>
-
-Software engineer at **Mixpanel**, working on AI systems: LLM tooling, agent workflows, and the infrastructure that keeps them from falling over. Previously at **Amazon**, building and automating large-scale data pipelines. MS and BS in Computer Science from the **University of Michigan**.
-
-[![jonhan.info](https://img.shields.io/badge/jonhan.info-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://jonhan.info)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asclkose/)
+<a href="https://jonhan.info"><img alt="More about me at jonhan.info" src="https://img.shields.io/badge/more%20about%20me%20%E2%86%92-jonhan.info-1a6b3c?style=for-the-badge&labelColor=1f2420"></a>
 
 ---
 
@@ -13,9 +8,9 @@ Software engineer at **Mixpanel**, working on AI systems: LLM tooling, agent wor
 
 | Project | What it is |
 | :--- | :--- |
-| **[lanterns-ai-dnd](https://github.com/asclkose/lanterns-ai-dnd)** | An AI Dungeon Master for two players: a tabletop RPG on Lantern Festival night in Tang-dynasty Chang'an, with painted scenes, d20 rolls and an AI storyteller over MCP. [Play the demo](https://asclkose.github.io/lanterns-ai-dnd/) |
-| **[agent-harness](https://github.com/asclkose/agent-harness)** | One shared working layer for coding agents: the same rules, memory and gated workflows in every Claude Code and Pi session. Python and bash, no dependencies |
-| **[InterviewPrepTemplate](https://github.com/asclkose/InterviewPrepTemplate)** | Turns an AI coding agent into a Senior-bar interviewer, tutor and researcher for one company's loop. Mocks, grades and lessons live in files |
+| **[lanterns-ai-dnd](https://github.com/asclkose/lanterns-ai-dnd)** | An AI Dungeon Master for two. [Play it](https://asclkose.github.io/lanterns-ai-dnd/) |
+| **[agent-harness](https://github.com/asclkose/agent-harness)** | Shared rules, memory and workflows for coding agents |
+| **[InterviewPrepTemplate](https://github.com/asclkose/InterviewPrepTemplate)** | An AI interviewer and tutor for interview prep |
 
 ### Toolkit
 
@@ -30,5 +25,3 @@ Software engineer at **Mixpanel**, working on AI systems: LLM tooling, agent wor
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
-
-<sub>Off the clock: movies, food, travel, watches and racing. More at <a href="https://jonhan.info">jonhan.info</a>.</sub>
