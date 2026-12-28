@@ -9,6 +9,7 @@
 | Project | What it is |
 | :--- | :--- |
 | **[lanterns-ai-dnd](https://github.com/asclkose/lanterns-ai-dnd)** | An AI Dungeon Master for two. [Play it](https://asclkose.github.io/lanterns-ai-dnd/) |
+| **[Health Hub](https://github.com/asclkose/Health-Hub-)** | A workout, run, weight and recipe log that stays in your browser |
 | **[agent-harness](https://github.com/asclkose/agent-harness)** | Shared rules, memory and workflows for coding agents |
 | **[InterviewPrepTemplate](https://github.com/asclkose/InterviewPrepTemplate)** | An AI interviewer and tutor for interview prep |
 
